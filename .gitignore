@@ -1,0 +1,12 @@
+*.mp4
+*.mov
+*.avi
+*.pt
+*.jpg
+!assets/*.jpg
+!assets/*.png
+output/
+__pycache__/
+.DS_Store
+.venv/
+chk.py
